@@ -13,6 +13,11 @@ import pytest
 from mbkn_btrfs_rescue.cli import main
 from mbkn_btrfs_rescue.config import load_config
 
+# The pre-push hook in a worktree carries GIT_DIR: a test's `git init` and `git commit` would then work on the real
+# repository (in mbkn-live-iso they committed to the pushed branch and set core.bare for every checkout, 2026-12-22).
+for _name in [name for name in os.environ if name.startswith("GIT_")]:
+    del os.environ[_name]
+
 MKFS = shutil.which("mkfs.btrfs")
 
 

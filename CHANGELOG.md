@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+- Python 3.14 only (`<3.15`): on 3.15 the tool stopped at start, `dissect.cstruct` 4.7 cannot be imported there.
+- Tests: a git hook's `GIT_DIR` no longer reaches the tests' own repositories.
+
 ## 0.4.0
 
 ### Recovery

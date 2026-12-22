@@ -105,7 +105,8 @@ fine; `best/` additionally has the rescued older versions.
 
 ## Requirements
 
-* Linux, Python ≥ 3.14, [uv](https://docs.astral.sh/uv/)
+* Linux, Python 3.14 (not 3.15 yet: `dissect.cstruct` 4.7 fails to import there),
+  [uv](https://docs.astral.sh/uv/). Run `uv sync` before you need the tool: uv may have to download Python 3.14
 * for FUSE: `fuse3` (`fusermount3`); for reconstructions from git repositories: `git`
 * for tests: `btrfs-progs` 6.12+ (`mkfs.btrfs --rootdir` with subvolumes)
 * read access to the device (see `scripts/device-access.sh`)
