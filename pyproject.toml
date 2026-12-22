@@ -3,7 +3,7 @@ name = "mbkn-btrfs-rescue"
 version = "0.4.0"
 description = "Read-only btrfs recovery: scan a device for tree blocks, index them in SQLite, browse and restore files"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.14,<3.15"  # 3.15: dissect.cstruct 4.7 fails on import (re.Scanner refuses its groups)
 dependencies = [
     "crc32c>=2.7",
     "dissect-btrfs>=1.10",
